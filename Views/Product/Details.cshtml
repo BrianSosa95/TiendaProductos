@@ -1,0 +1,7 @@
+@model TiendaProductos.Models.Product
+@{ ViewBag.Title = "Detalle"; }
+<h2>Detalle</h2>
+<div>Nombre: @Model.Name</div>
+<div>Precio: @Model.Price</div>
+<div>Stock: @Model.Stock</div>
+<p><a href="@Url.Action("Index")">Volver</a></p>

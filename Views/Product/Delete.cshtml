@@ -1,0 +1,9 @@
+@model TiendaProductos.Models.Product
+@{ ViewBag.Title = "Eliminar"; }
+<h2>Eliminar</h2>
+<p>¿Seguro que desea eliminar <strong>@Model.Name</strong>?</p>
+@using (Html.BeginForm()) {
+  @Html.AntiForgeryToken()
+  <button type="submit">Eliminar</button>
+  <a href="@Url.Action("Index")">Cancelar</a>
+}

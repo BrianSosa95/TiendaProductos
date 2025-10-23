@@ -1,0 +1,10 @@
+@model TiendaProductos.Models.Product
+@{ ViewBag.Title = "Crear Producto"; }
+<h2>Crear Producto</h2>
+@using (Html.BeginForm()) {
+  @Html.AntiForgeryToken()
+  <div>@Html.LabelFor(m => m.Name) @Html.EditorFor(m => m.Name) @Html.ValidationMessageFor(m => m.Name)</div>
+  <div>@Html.LabelFor(m => m.Price) @Html.EditorFor(m => m.Price)</div>
+  <div>@Html.LabelFor(m => m.Stock) @Html.EditorFor(m => m.Stock)</div>
+  <button type="submit">Guardar</button>
+}
